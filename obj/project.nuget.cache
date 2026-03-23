@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "k9XOefx+6Hw=",
+  "success": true,
+  "projectFilePath": "/Users/ian_santana/Documents/AulasMetodosHttp/AulasMetodosHttp.csproj",
+  "expectedPackageFiles": [
+    "/Users/ian_santana/.nuget/packages/microsoft.aspnetcore.openapi/10.0.3/microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "/Users/ian_santana/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
